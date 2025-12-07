@@ -1,6 +1,6 @@
 # Marketing AI Agent
 
-Multi-platform marketing copilot that blends **Agentic RAG** with a **Knowledge Graph (KG)** to answer marketing questions and generate platform-optimized ad copy. Built for the AI Intern assignment: the README now captures requirements, LangChain/LangGraph orchestration, setup, and evaluation details. Demo video is ready; deployment is intentionally out of scope for now.
+Multi-platform marketing copilot that blends **Agentic RAG** with a **Knowledge Graph (KG)** to answer marketing questions and generate platform-optimized ad copy.
 
 ## What It Does
 - Classifies queries into **Q&A** or **ad copy optimization** and routes through a LangGraph workflow.
